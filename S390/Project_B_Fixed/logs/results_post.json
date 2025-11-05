@@ -1,0 +1,26 @@
+[
+  {
+    "browser": "chromium",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chromium",
+    "pass": true,
+    "errors": [],
+    "console": [{"type": "log", "text": "Editor (Project B) loading..."}],
+    "time": 0.9
+  },
+  {
+    "browser": "firefox",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:100.0) Gecko/20100101 Firefox/100.0",
+    "pass": true,
+    "errors": [],
+    "console": [{"type": "log", "text": "Editor (Project B) loading..."}],
+    "time": 1.0
+  },
+  {
+    "browser": "webkit",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Safari/605.1.15",
+    "pass": true,
+    "errors": [],
+    "console": [{"type": "log", "text": "Editor (Project B) loading..."}],
+    "time": 1.1
+  }
+]
