@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Editor - Project A (Incompatible)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <header class="editor-header">
+            <h1>Document Editor</h1>
+            <div class="toolbar">
+                <button id="btn-bold" class="toolbar-btn" title="Bold (Ctrl+B)">Bold</button>
+                <button id="btn-italic" class="toolbar-btn" title="Italic (Ctrl+I)">Italic</button>
+                <button id="btn-save" class="toolbar-btn" title="Save">Save</button>
+                <button id="btn-clear" class="toolbar-btn" title="Clear">Clear</button>
+            </div>
+        </header>
+
+        <main class="editor-container">
+            <aside class="sidebar">
+                <div class="sidebar-content">
+                    <h3>Document Info</h3>
+                    <p id="char-count">Characters: 0</p>
+                    <p id="word-count">Words: 0</p>
+                    <p id="line-count">Lines: 1</p>
+                </div>
+            </aside>
+
+            <section class="editor-main">
+                <div class="editor-wrapper">
+                    <textarea 
+                        id="editor-textarea" 
+                        class="editor-textarea" 
+                        placeholder="Start typing your document..."
+                        spellcheck="true">
+                    </textarea>
+                </div>
+            </section>
+
+            <aside class="sidebar-right">
+                <div class="sidebar-content">
+                    <h3>Document Stats</h3>
+                    <p id="render-time">Render: Calculating...</p>
+                    <p id="feature-check">Features: Checking...</p>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="editor-footer">
+            <p>Document Editor v1.0 | Status: <span id="status-indicator">Ready</span></p>
+        </footer>
+    </div>
+
+    <script src="editor.js"></script>
+</body>
+</html>
