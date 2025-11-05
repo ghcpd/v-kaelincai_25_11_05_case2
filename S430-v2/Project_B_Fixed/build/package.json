@@ -1,0 +1,12 @@
+{
+  "name": "editor-transpile-example",
+  "version": "0.0.1",
+  "devDependencies": {
+    "@babel/cli": "^7.22.10",
+    "@babel/core": "^7.22.10",
+    "@babel/preset-env": "^7.22.10"
+  },
+  "scripts": {
+    "build": "babel ../src --out-dir ../src --extensions \".js\" --no-copy-ignored"
+  }
+}
