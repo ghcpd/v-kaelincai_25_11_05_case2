@@ -1,0 +1,28 @@
+/* Uses modern CSS Grid features that may not be supported in older Safari */
+html,body,#app{height:100%;margin:0}
+body{font-family:Arial, Helvetica, sans-serif;background:#fff;color:#222}
+
+.editor-root{display:flex;align-items:flex-start;justify-content:center;padding:40px}
+
+.grid-editor{
+  display:grid;
+  width:800px;
+  grid-template-columns: 1fr 300px; /* grid with two columns */
+  grid-template-rows: auto 1fr;
+  grid-template-areas: 
+    "toolbar toolbar"
+    "content sidebar";
+  gap:12px;
+}
+
+.toolbar{grid-area:toolbar;background:#f6f6f6;padding:8px;border-radius:4px}
+.content{grid-area:content;min-height:300px;padding:12px;border:1px solid #ddd}
+.sidebar{grid-area:sidebar;background:#fafafa;padding:8px;border-radius:4px}
+
+/* Use subgrid if available (some Safari builds lacked it) to create nested grids */
+.grid-editor > .toolbar, .grid-editor > .sidebar { display:grid; grid-auto-flow:row; gap:8px }
+.grid-editor > .content { display:block }
+
+/* Theme */
+body.dark{background:#1e1e1e;color:#eee}
+body.dark .content{background:#252526;border-color:#444}

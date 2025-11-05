@@ -1,7 +1,0 @@
-body,html{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif}
-#app{display:grid;grid-template-rows:64px 1fr;grid-template-columns:1fr;height:100vh}
-.header{background:#0366d6;color:#fff;display:flex;align-items:center;padding:0 20px}
-.editor-root{display:grid;grid-template-columns:1fr 300px;gap:16px;padding:16px}
-.panel{background:#fff;border-radius:6px;padding:12px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-.editor-area{min-height:200px;border:1px solid #ddd;padding:8px}
-/* This CSS Grid layout may not be fully supported in older Safari */
