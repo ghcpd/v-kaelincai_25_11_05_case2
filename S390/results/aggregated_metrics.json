@@ -1,4 +1,0 @@
-{
-  "pre": {"total": 3, "passes": 2, "pass_rate": 0.6667, "avg_time": 0.7, "errors": 1},
-  "post": {"total": 3, "passes": 3, "pass_rate": 1.0, "avg_time": 1.0, "errors": 0}
-}
