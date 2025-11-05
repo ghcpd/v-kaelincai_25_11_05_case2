@@ -1,0 +1,37 @@
+[
+  {
+    "id": "normal_chrome",
+    "env": "chromium",
+    "ua": "Chrome-Latest",
+    "payload": "default",
+    "expect": {"dom_contains_editor": true, "no_syntax_error": true}
+  },
+  {
+    "id": "safari14_legacy",
+    "env": "webkit",
+    "ua": "Safari-14",
+    "payload": "safari14",
+    "expect": {"dom_contains_editor": false, "error_type": "SyntaxError"}
+  },
+  {
+    "id": "firefox_normal",
+    "env": "firefox",
+    "ua": "Firefox-Latest",
+    "payload": "default",
+    "expect": {"dom_contains_editor": true, "no_syntax_error": true}
+  },
+  {
+    "id": "malformed_bundle",
+    "env": "chromium",
+    "ua": "Chrome-Latest",
+    "payload": "malformed",
+    "expect": {"dom_contains_editor": false, "error_type": "SyntaxError"}
+  },
+  {
+    "id": "polyfill_blocked",
+    "env": "webkit",
+    "ua": "Safari-14",
+    "payload": "polyfill_blocked",
+    "expect": {"dom_contains_editor": false, "error_type": "PolyfillLoadError"}
+  }
+]
