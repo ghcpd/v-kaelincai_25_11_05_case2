@@ -1,0 +1,5 @@
+html,body { height:100%; margin:0; font-family: Arial, sans-serif }
+.editor-flex { display:flex; flex-direction:column; height:100vh }
+.toolbar { background:#eee; padding:8px }
+.editor-flex > .editor { flex:1; padding:16px; border:1px solid #ddd; background:#fff }
+.editor-flex > .sidebar { background:#f7f7f7; padding:8px }

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tc1_modern",
+    "description": "Modern browser - Chrome latest",
+    "browser": "chromium",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "notes": "Should succeed on both pre and post implementations"
+  },
+  {
+    "id": "tc2_safari14",
+    "description": "Safari 14-like UA (no optional chaining support)",
+    "browser": "webkit",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Safari/605.1.15",
+    "notes": "Pre-Fix will produce SyntaxError; Post-Fix should work"
+  },
+  {
+    "id": "tc3_old_android",
+    "description": "Old Android WebView-like UA",
+    "browser": "chromium",
+    "user_agent": "Mozilla/5.0 (Linux; Android 8.0; SM-G950F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36",
+    "notes": "Test boundary for JS features and CSS Grid support"
+  },
+  {
+    "id": "tc4_malformed",
+    "description": "Malformed JS bundle (truncated) served",
+    "browser": "chromium",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "notes": "Simulate truncated JS by requesting a non-existing script; expect graceful failure"
+  },
+  {
+    "id": "tc5_polyfill_blocked",
+    "description": "Polyfill blocked (network blocked) to test fallback",
+    "browser": "webkit",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Safari/605.1.15",
+    "notes": "Post-Fix should still render using transpiled code even if external polyfill fails"
+  }
+]
